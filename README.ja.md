@@ -4,7 +4,7 @@
 
 🎃 ひと押しで、夜の景色が少し変わります。Ghost Lanterns 3D は、Lights Out のルールをかぼちゃの庭にしたパズル。紫色の魂のつながりを見ながら、すべての灯りをともしておばけを迎えましょう。12の問題と日替わりの庭を、自分のペースで楽しめます。
 
-**[ブラウザーで遊ぶ](https://halloween-3d.crazy3d.org/)** · [全12作のハロウィンゲームを見る](https://github.com/AshinTop/halloween-games) · [⭐ GitHub で Star を付ける](https://github.com/AshinTop/halloween-3d)
+**[ブラウザーで遊ぶ](https://crazy3d.org/halloween-3d)** · [全12作のハロウィンゲームを見る](https://github.com/AshinTop/halloween-games) · [⭐ GitHub で Star を付ける](https://github.com/AshinTop/halloween-3d)
 
 README は5言語に対応しています。**ゲーム内の表示は現在、英語と簡体字中国語のみ**で、文書の翻訳は画面の言語を変更しません。
 
@@ -89,6 +89,8 @@ npm test
 
 隣接ルール、再帰しない魂のペア、操作の可逆性、主線すべての解法、3×3 の最少手数、不正リンク、365日分の問題を確認します。投影では回転、サイズ変更、小窓の境界、奥行きの順序も対象です。
 
+プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/halloween-3d)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://halloween-3d.crazy3d.org/?embed=1` を使用してください。下の iframe 例ではゲームのサブドメインを使用しています。
+
 ```html
 <iframe src="https://halloween-3d.crazy3d.org/?embed=1"
   title="Ghost Lanterns 3D"
@@ -102,10 +104,10 @@ npm test
 
 ## ほかのハロウィンゲームもどうぞ
 
-- **[Ghostkeeper Maze 3D](https://halloween-haunted-maze.crazy3d.org/)** · [ソース](https://github.com/AshinTop/halloween-haunted-maze) — 一人称の迷路を歩き、3匹のランタンの精を救出。
-- **[Pumpkin 2048](https://halloween-2048.crazy3d.org/)** · [ソース](https://github.com/AshinTop/halloween-2048) — 数字のかぼちゃを合成し、指定位置を目指す試練に挑戦。
-- **[Witch’s Potion Match](https://halloween-potion-match.crazy3d.org/)** · [ソース](https://github.com/AshinTop/halloween-potion-match) — 材料を交換して連鎖を起こし、レシピのろうそくを灯す。
-- **[Moonlit Mirrors](https://halloween-mirror-hearts.crazy3d.org/)** · [ソース](https://github.com/AshinTop/halloween-mirror-hearts) — 鏡のように動く2匹のおばけを、同時に家へ導く。
+- **[Ghostkeeper Maze 3D](https://crazy3d.org/halloween-haunted-maze)** · [ソース](https://github.com/AshinTop/halloween-haunted-maze) — 一人称の迷路を歩き、3匹のランタンの精を救出。
+- **[Pumpkin 2048](https://crazy3d.org/midnight-pumpkin-2048)** · [ソース](https://github.com/AshinTop/halloween-2048) — 数字のかぼちゃを合成し、指定位置を目指す試練に挑戦。
+- **[Witch’s Potion Match](https://crazy3d.org/halloween-potion-match)** · [ソース](https://github.com/AshinTop/halloween-potion-match) — 材料を交換して連鎖を起こし、レシピのろうそくを灯す。
+- **[Moonlit Mirrors](https://crazy3d.org/halloween-mirror-hearts)** · [ソース](https://github.com/AshinTop/halloween-mirror-hearts) — 鏡のように動く2匹のおばけを、同時に家へ導く。
 
 ## 制作と応援
 

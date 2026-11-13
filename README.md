@@ -4,7 +4,7 @@
 
 🎃 One touch can brighten a whole corner of the night. Ghost Lanterns 3D turns classic Lights Out into a small pumpkin garden: flip the lanterns, follow violet soul links, and welcome the ghosts home. Twelve authored puzzles and a daily garden invite a quiet moment of experimentation.
 
-**[Play online](https://halloween-3d.crazy3d.org/)** · [Explore all 12 Halloween games](https://github.com/AshinTop/halloween-games) · [⭐ Star this repository](https://github.com/AshinTop/halloween-3d)
+**[Play online](https://crazy3d.org/halloween-3d)** · [Explore all 12 Halloween games](https://github.com/AshinTop/halloween-games) · [⭐ Star this repository](https://github.com/AshinTop/halloween-3d)
 
 README translations cover five languages. The **game interface currently supports English and Simplified Chinese only**.
 
@@ -89,6 +89,8 @@ npm test
 
 Tests cover adjacency, non-recursive soul links, reversible moves, every campaign solution, minimum-click results for 3×3 puzzles, invalid links, and 365 daily solutions. Projection checks cover rotation, resizing, narrow frames, and depth ordering.
 
+Player page: [Play on Crazy3D](https://crazy3d.org/halloween-3d). For embedding, use the direct game URL `https://halloween-3d.crazy3d.org/?embed=1`, not the Crazy3D page. Keep the iframe example below on the game subdomain.
+
 ```html
 <iframe src="https://halloween-3d.crazy3d.org/?embed=1"
   title="Ghost Lanterns 3D"
@@ -102,10 +104,10 @@ See [EMBEDDING.md](EMBEDDING.md) for sizing, storage, input focus, and permissio
 
 ## More little Halloween adventures
 
-- **[Ghostkeeper Maze 3D](https://halloween-haunted-maze.crazy3d.org/)** · [Source](https://github.com/AshinTop/halloween-haunted-maze) — Explore first-person corridors and rescue three lantern spirits.
-- **[Pumpkin 2048](https://halloween-2048.crazy3d.org/)** · [Source](https://github.com/AshinTop/halloween-2048) — Merge numbered pumpkins and solve positional Lantern Trials.
-- **[Witch’s Potion Match](https://halloween-potion-match.crazy3d.org/)** · [Source](https://github.com/AshinTop/halloween-potion-match) — Swap ingredients, trigger cascades, and light recipe candles.
-- **[Moonlit Mirrors](https://halloween-mirror-hearts.crazy3d.org/)** · [Source](https://github.com/AshinTop/halloween-mirror-hearts) — Guide two ghosts together through reflected puzzle boards.
+- **[Ghostkeeper Maze 3D](https://crazy3d.org/halloween-haunted-maze)** · [Source](https://github.com/AshinTop/halloween-haunted-maze) — Explore first-person corridors and rescue three lantern spirits.
+- **[Pumpkin 2048](https://crazy3d.org/midnight-pumpkin-2048)** · [Source](https://github.com/AshinTop/halloween-2048) — Merge numbered pumpkins and solve positional Lantern Trials.
+- **[Witch’s Potion Match](https://crazy3d.org/halloween-potion-match)** · [Source](https://github.com/AshinTop/halloween-potion-match) — Swap ingredients, trigger cascades, and light recipe candles.
+- **[Moonlit Mirrors](https://crazy3d.org/halloween-mirror-hearts)** · [Source](https://github.com/AshinTop/halloween-mirror-hearts) — Guide two ghosts together through reflected puzzle boards.
 
 ## Credits and support
 

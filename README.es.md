@@ -4,7 +4,7 @@
 
 🎃 Un toque puede iluminar todo un rincón de la noche. Ghost Lanterns 3D convierte la lógica de Lights Out en un pequeño jardín de calabazas. Cambia las luces, sigue los vínculos violetas y recibe a los fantasmas en casa con doce puzles diseñados y un jardín diario.
 
-**[Jugar ahora](https://halloween-3d.crazy3d.org/)** · [Ver los 12 juegos de Halloween](https://github.com/AshinTop/halloween-games) · [⭐ Dar una estrella en GitHub](https://github.com/AshinTop/halloween-3d)
+**[Jugar ahora](https://crazy3d.org/halloween-3d)** · [Ver los 12 juegos de Halloween](https://github.com/AshinTop/halloween-games) · [⭐ Dar una estrella en GitHub](https://github.com/AshinTop/halloween-3d)
 
 El README está disponible en cinco idiomas. La **interfaz del juego solo ofrece inglés y chino simplificado**.
 
@@ -89,6 +89,8 @@ npm test
 
 Las pruebas cubren vecindad, vínculos no recursivos, reversibilidad, soluciones de campaña, mínimos de 3×3, enlaces inválidos y 365 diarios. También revisan proyección, giro, cambio de tamaño, marcos estrechos y orden de profundidad.
 
+Página para jugar: [Jugar en Crazy3D](https://crazy3d.org/halloween-3d). Para incrustar el juego, utiliza la URL directa `https://halloween-3d.crazy3d.org/?embed=1`, no la página de Crazy3D. El ejemplo de iframe de abajo conserva el subdominio del juego.
+
 ```html
 <iframe src="https://halloween-3d.crazy3d.org/?embed=1"
   title="Ghost Lanterns 3D"
@@ -102,10 +104,10 @@ Consulta [EMBEDDING.md](EMBEDDING.md) para tamaño, almacenamiento, foco y permi
 
 ## Más pequeñas aventuras de Halloween
 
-- **[Ghostkeeper Maze 3D](https://halloween-haunted-maze.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-haunted-maze) — Explora pasillos en primera persona y rescata tres espíritus-linterna.
-- **[Pumpkin 2048](https://halloween-2048.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-2048) — Combina calabazas numeradas y resuelve pruebas con casillas objetivo.
-- **[Witch’s Potion Match](https://halloween-potion-match.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-potion-match) — Intercambia ingredientes, provoca cascadas y enciende velas.
-- **[Moonlit Mirrors](https://halloween-mirror-hearts.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-mirror-hearts) — Guía a dos fantasmas a la vez por tableros reflejados.
+- **[Ghostkeeper Maze 3D](https://crazy3d.org/halloween-haunted-maze)** · [Código](https://github.com/AshinTop/halloween-haunted-maze) — Explora pasillos en primera persona y rescata tres espíritus-linterna.
+- **[Pumpkin 2048](https://crazy3d.org/midnight-pumpkin-2048)** · [Código](https://github.com/AshinTop/halloween-2048) — Combina calabazas numeradas y resuelve pruebas con casillas objetivo.
+- **[Witch’s Potion Match](https://crazy3d.org/halloween-potion-match)** · [Código](https://github.com/AshinTop/halloween-potion-match) — Intercambia ingredientes, provoca cascadas y enciende velas.
+- **[Moonlit Mirrors](https://crazy3d.org/halloween-mirror-hearts)** · [Código](https://github.com/AshinTop/halloween-mirror-hearts) — Guía a dos fantasmas a la vez por tableros reflejados.
 
 ## Créditos y apoyo
 

@@ -4,7 +4,7 @@
 
 🎃 轻轻一点，夜色的一角就会改变。Ghost Lanterns 3D 把经典 Lights Out 翻灯规则装进小小南瓜花园：观察灯光、留意紫色灵魂连线，把每一盏灯点亮，迎接幽灵回家。十二个设计关卡和每日花园，都可以慢慢试、慢慢想。
 
-**[立即试玩](https://halloween-3d.crazy3d.org/)** · [浏览全部 12 款万圣节游戏](https://github.com/AshinTop/halloween-games) · [⭐ 在 GitHub 点亮 Star](https://github.com/AshinTop/halloween-3d)
+**[立即试玩](https://crazy3d.org/halloween-3d)** · [浏览全部 12 款万圣节游戏](https://github.com/AshinTop/halloween-games) · [⭐ 在 GitHub 点亮 Star](https://github.com/AshinTop/halloween-3d)
 
 README 提供五种语言版本。**游戏界面目前仅支持英语和简体中文**；文档翻译不代表新增了对应界面语言。
 
@@ -89,6 +89,8 @@ npm test
 
 检查覆盖相邻影响、非递归灵魂连线、可逆点击、全部主线解法、3×3 最少点击结果、无效链接及 365 个每日题目。投影检查包括旋转、缩放适配、小窗口边界与深度排序。
 
+玩家页面：[在 Crazy3D 游玩](https://crazy3d.org/halloween-3d)。嵌入时使用游戏直连地址 `https://halloween-3d.crazy3d.org/?embed=1`，不要把 Crazy3D 游戏介绍页用作 iframe；下方示例保留游戏子域名。
+
 ```html
 <iframe src="https://halloween-3d.crazy3d.org/?embed=1"
   title="Ghost Lanterns 3D"
@@ -102,10 +104,10 @@ npm test
 
 ## 继续逛逛万圣节小游戏集
 
-- **[Ghostkeeper Maze 3D](https://halloween-haunted-maze.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-haunted-maze) — 进入第一人称迷宫，寻找三只灯笼精灵。
-- **[Pumpkin 2048](https://halloween-2048.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-2048) — 合成南瓜数字，挑战指定落点的灯笼试炼。
-- **[Witch’s Potion Match](https://halloween-potion-match.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-potion-match) — 交换魔药原料，触发连锁并点亮烛火。
-- **[Moonlit Mirrors](https://halloween-mirror-hearts.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-mirror-hearts) — 用镜像移动同时引导两只幽灵回家。
+- **[Ghostkeeper Maze 3D](https://crazy3d.org/halloween-haunted-maze)** · [源码](https://github.com/AshinTop/halloween-haunted-maze) — 进入第一人称迷宫，寻找三只灯笼精灵。
+- **[Pumpkin 2048](https://crazy3d.org/midnight-pumpkin-2048)** · [源码](https://github.com/AshinTop/halloween-2048) — 合成南瓜数字，挑战指定落点的灯笼试炼。
+- **[Witch’s Potion Match](https://crazy3d.org/halloween-potion-match)** · [源码](https://github.com/AshinTop/halloween-potion-match) — 交换魔药原料，触发连锁并点亮烛火。
+- **[Moonlit Mirrors](https://crazy3d.org/halloween-mirror-hearts)** · [源码](https://github.com/AshinTop/halloween-mirror-hearts) — 用镜像移动同时引导两只幽灵回家。
 
 ## 创作说明与支持
 
