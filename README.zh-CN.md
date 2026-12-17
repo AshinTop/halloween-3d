@@ -45,7 +45,7 @@ README 提供五种语言版本。**游戏界面目前仅支持英语和简体�
 
 主线进度、当前主线局面、偏好、最佳步数和是否使用提示的记录保存在当前浏览器，没有账号或在线排行榜。每日题目按 **UTC 日期**选择，可能与你当地日期不同。
 
-这个[灵魂配对花园链接](https://halloween-3d.crazy3d.org/#p=v1.3.26.0-8)包含初始棋盘、尺寸和配对信息。分享不会传输当前移动过程或回放；朋友打开的是同一道起始题，可以独立寻找解法。
+这个[灵魂配对花园链接](https://crazy3d.org/embed/halloween-3d/#p=v1.3.26.0-8)包含初始棋盘、尺寸和配对信息。分享不会传输当前移动过程或回放；朋友打开的是同一道起始题，可以独立寻找解法。
 
 ## 实机界面截图与视频介绍
 
@@ -53,7 +53,7 @@ README 提供五种语言版本。**游戏界面目前仅支持英语和简体�
 
 实际游戏在紧凑浏览器 iframe 中的截图，用于展示小窗口布局，不代表实体手机测试。
 
-[打开视频播放器与文字介绍](https://halloween-3d.crazy3d.org/intro.html) · [下载 MP4](docs/media/intro.mp4)
+[打开视频播放器与文字介绍](https://crazy3d.org/embed/halloween-3d/intro.html) · [下载 MP4](docs/media/intro.mp4)
 
 **24 秒无声介绍视频**由真实游戏截图与字幕编排而成，用于介绍画面与玩法，并非连续操作录像或音效演示。
 
@@ -89,10 +89,10 @@ npm test
 
 检查覆盖相邻影响、非递归灵魂连线、可逆点击、全部主线解法、3×3 最少点击结果、无效链接及 365 个每日题目。投影检查包括旋转、缩放适配、小窗口边界与深度排序。
 
-玩家页面：[在 Crazy3D 游玩](https://crazy3d.org/halloween-3d)。嵌入时使用游戏直连地址 `https://halloween-3d.crazy3d.org/?embed=1`，不要把 Crazy3D 游戏介绍页用作 iframe；下方示例保留游戏子域名。
+玩家页面：[在 Crazy3D 游玩](https://crazy3d.org/halloween-3d)。嵌入时使用游戏直连地址 `https://crazy3d.org/embed/halloween-3d/?embed=1`，不要把 Crazy3D 游戏介绍页用作 iframe；
 
 ```html
-<iframe src="https://halloween-3d.crazy3d.org/?embed=1"
+<iframe src="https://crazy3d.org/embed/halloween-3d/?embed=1"
   title="Ghost Lanterns 3D"
   style="display:block;width:100%;height:540px;border:0"
   allow="fullscreen" allowfullscreen></iframe>

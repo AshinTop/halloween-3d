@@ -45,7 +45,7 @@ Observa toda la cruz que cambia, no solo la luz que quieres encender. A veces ap
 
 El progreso de campaña, la sesión de campaña actual, las preferencias, los mejores resultados y el uso de pistas se guardan en el navegador. No hay cuenta ni clasificación en línea. El reto diario usa la **fecha UTC**, que puede diferir de tu fecha local.
 
-Este [jardín con pareja de almas](https://halloween-3d.crazy3d.org/#p=v1.3.26.0-8) incluye tablero inicial, tamaño y vínculos. Compartir no envía tus movimientos actuales ni una repetición; otra persona recibe el mismo problema para resolverlo por su cuenta.
+Este [jardín con pareja de almas](https://crazy3d.org/embed/halloween-3d/#p=v1.3.26.0-8) incluye tablero inicial, tamaño y vínculos. Compartir no envía tus movimientos actuales ni una repetición; otra persona recibe el mismo problema para resolverlo por su cuenta.
 
 ## Capturas y presentación en vídeo
 
@@ -53,7 +53,7 @@ Este [jardín con pareja de almas](https://halloween-3d.crazy3d.org/#p=v1.3.26.0
 
 Captura real dentro de un iframe compacto. Muestra la distribución en una ventana pequeña, no una prueba en un teléfono físico.
 
-[Reproductor y transcripción](https://halloween-3d.crazy3d.org/intro.html) · [Descargar el MP4](docs/media/intro.mp4)
+[Reproductor y transcripción](https://crazy3d.org/embed/halloween-3d/intro.html) · [Descargar el MP4](docs/media/intro.mp4)
 
 La **presentación de 24 segundos, sin sonido**, combina capturas reales y rótulos. Es un recorrido visual, no una partida grabada de forma continua ni una muestra de audio.
 
@@ -89,10 +89,10 @@ npm test
 
 Las pruebas cubren vecindad, vínculos no recursivos, reversibilidad, soluciones de campaña, mínimos de 3×3, enlaces inválidos y 365 diarios. También revisan proyección, giro, cambio de tamaño, marcos estrechos y orden de profundidad.
 
-Página para jugar: [Jugar en Crazy3D](https://crazy3d.org/halloween-3d). Para incrustar el juego, utiliza la URL directa `https://halloween-3d.crazy3d.org/?embed=1`, no la página de Crazy3D. El ejemplo de iframe de abajo conserva el subdominio del juego.
+Página para jugar: [Jugar en Crazy3D](https://crazy3d.org/halloween-3d). Para incrustar el juego, utiliza la URL directa `https://crazy3d.org/embed/halloween-3d/?embed=1`, no la página de Crazy3D. El ejemplo de iframe de abajo
 
 ```html
-<iframe src="https://halloween-3d.crazy3d.org/?embed=1"
+<iframe src="https://crazy3d.org/embed/halloween-3d/?embed=1"
   title="Ghost Lanterns 3D"
   style="display:block;width:100%;height:540px;border:0"
   allow="fullscreen" allowfullscreen></iframe>

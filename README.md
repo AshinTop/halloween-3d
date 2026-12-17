@@ -45,7 +45,7 @@ Watch the whole cross of a move rather than only the lantern you want to light. 
 
 Campaign progress, the current campaign session, preferences, best move counts, and hint-use records stay in the browser. There is no account or online leaderboard. The daily puzzle uses the **UTC date**, which can differ from your local date.
 
-A [shared soul-pair garden](https://halloween-3d.crazy3d.org/#p=v1.3.26.0-8) contains its starting board, dimensions, and links. Sharing does not transmit your current moves or a replay. A friend receives the same puzzle to solve independently.
+A [shared soul-pair garden](https://crazy3d.org/embed/halloween-3d/#p=v1.3.26.0-8) contains its starting board, dimensions, and links. Sharing does not transmit your current moves or a replay. A friend receives the same puzzle to solve independently.
 
 ## Screenshots and video
 
@@ -53,7 +53,7 @@ A [shared soul-pair garden](https://halloween-3d.crazy3d.org/#p=v1.3.26.0-8) con
 
 Actual game screenshot from a compact browser iframe; this demonstrates the small-window layout, not a physical-phone test.
 
-[Video player and transcript](https://halloween-3d.crazy3d.org/intro.html) · [Download the MP4](docs/media/intro.mp4)
+[Video player and transcript](https://crazy3d.org/embed/halloween-3d/intro.html) · [Download the MP4](docs/media/intro.mp4)
 
 The **24-second silent introduction** combines actual screenshots and captions. It is a visual tour, not continuous gameplay footage or an audio demonstration.
 
@@ -89,10 +89,10 @@ npm test
 
 Tests cover adjacency, non-recursive soul links, reversible moves, every campaign solution, minimum-click results for 3×3 puzzles, invalid links, and 365 daily solutions. Projection checks cover rotation, resizing, narrow frames, and depth ordering.
 
-Player page: [Play on Crazy3D](https://crazy3d.org/halloween-3d). For embedding, use the direct game URL `https://halloween-3d.crazy3d.org/?embed=1`, not the Crazy3D page. Keep the iframe example below on the game subdomain.
+Player page: [Play on Crazy3D](https://crazy3d.org/halloween-3d). For embedding, use the direct game URL `https://crazy3d.org/embed/halloween-3d/?embed=1`, not the Crazy3D page.
 
 ```html
-<iframe src="https://halloween-3d.crazy3d.org/?embed=1"
+<iframe src="https://crazy3d.org/embed/halloween-3d/?embed=1"
   title="Ghost Lanterns 3D"
   style="display:block;width:100%;height:540px;border:0"
   allow="fullscreen" allowfullscreen></iframe>
