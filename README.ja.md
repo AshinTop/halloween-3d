@@ -45,7 +45,7 @@ Undo は1手前へ戻し、Hint は今の盤面から最少クリックで解く
 
 主線の進行、現在の主線セッション、設定、最少手数、ヒント使用の記録はブラウザーに保存します。アカウントやオンライン順位表はありません。日替わり問題は **UTC の日付**で決まり、手元の日付と異なることがあります。
 
-この[魂のペアがある庭](https://halloween-3d.crazy3d.org/#p=v1.3.26.0-8)のリンクには、開始盤面、サイズ、ペアの情報が含まれます。途中の手順やリプレイは送らず、相手も同じ初期問題から考えられます。
+この[魂のペアがある庭](https://crazy3d.org/embed/halloween-3d/#p=v1.3.26.0-8)のリンクには、開始盤面、サイズ、ペアの情報が含まれます。途中の手順やリプレイは送らず、相手も同じ初期問題から考えられます。
 
 ## 画面と紹介動画
 
@@ -53,7 +53,7 @@ Undo は1手前へ戻し、Hint は今の盤面から最少クリックで解く
 
 実際のゲームを小さなブラウザー iframe で撮影した画面です。小窓の配置を示すもので、実機スマートフォンの検証ではありません。
 
-[動画プレーヤーと説明文](https://halloween-3d.crazy3d.org/intro.html) · [MP4 をダウンロード](docs/media/intro.mp4)
+[動画プレーヤーと説明文](https://crazy3d.org/embed/halloween-3d/intro.html) · [MP4 をダウンロード](docs/media/intro.mp4)
 
 **24秒の無音紹介動画**は、実際のスクリーンショットと字幕を組み合わせています。連続プレイの録画や効果音の試聴ではなく、画面と遊び方の紹介です。
 
@@ -89,10 +89,10 @@ npm test
 
 隣接ルール、再帰しない魂のペア、操作の可逆性、主線すべての解法、3×3 の最少手数、不正リンク、365日分の問題を確認します。投影では回転、サイズ変更、小窓の境界、奥行きの順序も対象です。
 
-プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/halloween-3d)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://halloween-3d.crazy3d.org/?embed=1` を使用してください。下の iframe 例ではゲームのサブドメインを使用しています。
+プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/halloween-3d)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://crazy3d.org/embed/halloween-3d/?embed=1` を使用してください。
 
 ```html
-<iframe src="https://halloween-3d.crazy3d.org/?embed=1"
+<iframe src="https://crazy3d.org/embed/halloween-3d/?embed=1"
   title="Ghost Lanterns 3D"
   style="display:block;width:100%;height:540px;border:0"
   allow="fullscreen" allowfullscreen></iframe>

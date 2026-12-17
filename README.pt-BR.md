@@ -45,7 +45,7 @@ Observe toda a cruz alterada, não apenas a luz que deseja acender. Apagar uma l
 
 Progresso da campanha, sessão atual da campanha, preferências, melhores resultados e registros de uso de dicas ficam no navegador. Não há conta nem ranking online. O desafio diário usa a **data UTC**, que pode ser diferente da data local.
 
-Este [jardim com um par de almas](https://halloween-3d.crazy3d.org/#p=v1.3.26.0-8) inclui o tabuleiro inicial, seu tamanho e os pares. Compartilhar não envia seus movimentos atuais nem um replay; a outra pessoa recebe o mesmo problema para resolver.
+Este [jardim com um par de almas](https://crazy3d.org/embed/halloween-3d/#p=v1.3.26.0-8) inclui o tabuleiro inicial, seu tamanho e os pares. Compartilhar não envia seus movimentos atuais nem um replay; a outra pessoa recebe o mesmo problema para resolver.
 
 ## Capturas de tela e vídeo de apresentação
 
@@ -53,7 +53,7 @@ Este [jardim com um par de almas](https://halloween-3d.crazy3d.org/#p=v1.3.26.0-
 
 Captura real em um iframe compacto. Ela mostra o layout em uma janela pequena, não um teste em celular físico.
 
-[Player de vídeo e transcrição](https://halloween-3d.crazy3d.org/intro.html) · [Baixar o MP4](docs/media/intro.mp4)
+[Player de vídeo e transcrição](https://crazy3d.org/embed/halloween-3d/intro.html) · [Baixar o MP4](docs/media/intro.mp4)
 
 A **apresentação de 24 segundos, sem áudio**, combina capturas reais e legendas. É um passeio visual, não uma partida gravada continuamente nem uma demonstração sonora.
 
@@ -89,10 +89,10 @@ npm test
 
 Os testes cobrem vizinhança, pares não recursivos, reversibilidade, soluções da campanha, mínimos em 3×3, links inválidos e 365 desafios diários. A projeção também é verificada quanto a giro, redimensionamento, janelas estreitas e ordem de profundidade.
 
-Página para jogar: [Jogar na Crazy3D](https://crazy3d.org/halloween-3d). Para incorporar o jogo, use o endereço direto `https://halloween-3d.crazy3d.org/?embed=1`, não a página da Crazy3D. O exemplo de iframe abaixo mantém o subdomínio do jogo.
+Página para jogar: [Jogar na Crazy3D](https://crazy3d.org/halloween-3d). Para incorporar o jogo, use o endereço direto `https://crazy3d.org/embed/halloween-3d/?embed=1`, não a página da Crazy3D.
 
 ```html
-<iframe src="https://halloween-3d.crazy3d.org/?embed=1"
+<iframe src="https://crazy3d.org/embed/halloween-3d/?embed=1"
   title="Ghost Lanterns 3D"
   style="display:block;width:100%;height:540px;border:0"
   allow="fullscreen" allowfullscreen></iframe>
